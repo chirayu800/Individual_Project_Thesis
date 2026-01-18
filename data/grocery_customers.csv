@@ -1,0 +1,501 @@
+customer_id,area,age_group,family_size,income_level,visit_frequency,avg_basket_size_npr,price_sensitive,organic_preference,local_product_preference,payment_preference,loyalty_member,months_shopping,customer_since
+1,Pulchowk,46-60,3,High,Weekly,1321,False,True,True,Digital Wallet,True,36,2022-12-09
+2,Kalimati,36-45,2,High,Bi-weekly,2005,False,True,False,Card,True,58,2021-02-17
+3,Jhamsikhel,18-25,1,Medium,2-3x/week,1075,False,False,True,Digital Wallet,True,44,2022-04-13
+4,Pulchowk,60+,2,High,Weekly,2040,False,True,False,Mobile Banking,True,50,2021-10-15
+5,Koteshwor,26-35,1,Medium,2-3x/week,1054,False,False,True,Card,True,50,2021-10-15
+6,Kalimati,46-60,4,Medium,2-3x/week,1076,False,False,False,Digital Wallet,True,14,2024-09-29
+7,Kalimati,36-45,4,High,Bi-weekly,2972,False,False,False,Cash,True,45,2022-03-14
+8,Balaju,26-35,1,Low,2-3x/week,428,True,True,True,Mobile Banking,True,17,2024-07-01
+9,Kalimati,36-45,5,Low,Daily,340,True,False,False,Cash,True,33,2023-03-09
+10,Pulchowk,26-35,2,Medium,2-3x/week,1146,True,True,False,Digital Wallet,True,26,2023-10-05
+11,Pulchowk,46-60,4,Medium,2-3x/week,1153,True,False,False,Cash,True,32,2023-04-08
+12,Baneshwor,46-60,3,Medium,Weekly,635,False,False,False,Digital Wallet,True,42,2022-06-12
+13,Balaju,26-35,2,Low,2-3x/week,745,True,False,False,Mobile Banking,True,39,2022-09-10
+14,Thamel,26-35,2,Low,Daily,558,True,True,True,Card,True,37,2022-11-09
+15,Thamel,26-35,2,High,2-3x/week,2831,False,False,True,Cash,True,58,2021-02-17
+16,Baneshwor,26-35,2,Medium,Daily,680,True,False,True,Cash,True,32,2023-04-08
+17,Thamel,36-45,4,Medium,2-3x/week,1309,True,False,False,Cash,True,38,2022-10-10
+18,Kalimati,36-45,6,Medium,Weekly,743,False,False,True,Cash,True,20,2024-04-02
+19,Chabahil,36-45,2,Medium,Daily,1463,True,False,True,Cash,True,40,2022-08-11
+20,Thamel,36-45,5,Medium,2-3x/week,897,True,False,False,Cash,True,49,2021-11-14
+21,Lazimpat,60+,3,Medium,Weekly,608,True,False,False,Digital Wallet,True,54,2021-06-17
+22,Kalimati,46-60,5,High,Weekly,1303,False,False,True,Cash,True,35,2023-01-08
+23,Balaju,18-25,1,Medium,2-3x/week,1319,False,True,True,Card,True,48,2021-12-14
+24,Baneshwor,26-35,3,Medium,2-3x/week,1287,True,False,True,Cash,True,38,2022-10-10
+25,Jhamsikhel,26-35,3,Medium,Weekly,1397,False,False,False,Cash,True,48,2021-12-14
+26,Baluwatar,36-45,5,Low,Weekly,457,True,False,False,Cash,True,41,2022-07-12
+27,Kupondole,46-60,4,High,Bi-weekly,2192,False,True,True,Cash,True,33,2023-03-09
+28,Baluwatar,26-35,2,High,Weekly,1885,False,True,False,Mobile Banking,False,2,2025-09-24
+29,Sankhamul,26-35,2,High,2-3x/week,1445,False,False,True,Mobile Banking,True,35,2023-01-08
+30,Lazimpat,46-60,6,Medium,2-3x/week,1284,True,True,True,Cash,True,51,2021-09-15
+31,Pulchowk,18-25,2,Medium,2-3x/week,650,True,False,True,Digital Wallet,True,22,2024-02-02
+32,Thamel,18-25,3,Medium,Daily,863,False,False,False,Cash,True,45,2022-03-14
+33,Baneshwor,36-45,4,Low,Daily,669,True,False,True,Card,True,19,2024-05-02
+34,Chabahil,36-45,3,Low,Daily,426,True,False,True,Cash,False,1,2025-10-24
+35,Lazimpat,26-35,1,Low,Weekly,684,True,False,False,Digital Wallet,True,22,2024-02-02
+36,Pulchowk,18-25,2,Low,Daily,584,True,True,True,Cash,True,46,2022-02-12
+37,Baneshwor,26-35,1,Medium,Weekly,1211,True,False,True,Digital Wallet,False,5,2025-06-26
+38,Baneshwor,18-25,2,Medium,2-3x/week,1368,True,False,False,Mobile Banking,False,2,2025-09-24
+39,Thamel,46-60,4,High,Weekly,2898,False,False,True,Cash,True,37,2022-11-09
+40,Chabahil,26-35,4,High,2-3x/week,1596,False,False,True,Cash,True,50,2021-10-15
+41,Baluwatar,26-35,2,Medium,2-3x/week,1017,True,False,False,Card,True,11,2024-12-28
+42,Kalimati,36-45,5,Medium,Daily,1056,True,False,False,Cash,True,49,2021-11-14
+43,Pulchowk,36-45,5,Medium,Daily,1294,False,False,True,Mobile Banking,True,20,2024-04-02
+44,Balaju,26-35,3,Medium,Daily,832,False,False,False,Digital Wallet,True,52,2021-08-16
+45,Baluwatar,36-45,2,Low,2-3x/week,735,True,False,False,Card,True,57,2021-03-19
+46,Pulchowk,18-25,2,Low,2-3x/week,432,True,False,True,Digital Wallet,True,47,2022-01-13
+47,Chabahil,36-45,5,High,Bi-weekly,2397,False,False,True,Digital Wallet,True,58,2021-02-17
+48,Lazimpat,18-25,1,High,Weekly,2565,False,False,False,Mobile Banking,False,4,2025-07-26
+49,Baneshwor,26-35,1,Medium,2-3x/week,690,True,False,True,Cash,True,50,2021-10-15
+50,Chabahil,36-45,5,High,Bi-weekly,2224,False,False,True,Cash,True,49,2021-11-14
+51,Balaju,46-60,3,High,2-3x/week,1871,False,False,True,Cash,True,21,2024-03-03
+52,Sankhamul,46-60,3,Medium,Daily,646,False,False,True,Card,True,54,2021-06-17
+53,Baluwatar,46-60,2,Medium,Weekly,957,True,False,True,Cash,True,26,2023-10-05
+54,Kalimati,26-35,2,Low,Weekly,491,True,False,True,Cash,True,53,2021-07-17
+55,Baneshwor,36-45,3,Low,Daily,689,True,False,False,Card,False,2,2025-09-24
+56,Koteshwor,46-60,5,Low,Daily,588,True,False,True,Mobile Banking,True,11,2024-12-28
+57,Kupondole,36-45,4,High,Weekly,2833,False,True,True,Cash,True,55,2021-05-18
+58,Jhamsikhel,36-45,4,High,Bi-weekly,2246,False,False,False,Digital Wallet,True,17,2024-07-01
+59,Kupondole,36-45,3,High,Weekly,2669,False,False,False,Cash,True,31,2023-05-08
+60,Kalimati,18-25,2,Medium,Weekly,905,False,False,True,Mobile Banking,True,57,2021-03-19
+61,Thamel,26-35,1,Medium,2-3x/week,1177,False,False,False,Mobile Banking,True,50,2021-10-15
+62,Lazimpat,36-45,4,Low,2-3x/week,548,True,False,False,Cash,True,55,2021-05-18
+63,Koteshwor,46-60,6,Low,Weekly,629,True,False,True,Cash,False,6,2025-05-27
+64,Kupondole,26-35,1,Medium,2-3x/week,710,True,True,True,Cash,True,8,2025-03-28
+65,Baneshwor,26-35,2,High,Weekly,1292,False,False,False,Cash,True,21,2024-03-03
+66,Kupondole,26-35,2,Low,2-3x/week,432,True,False,True,Card,True,14,2024-09-29
+67,Koteshwor,36-45,2,High,Weekly,1438,False,False,True,Cash,True,17,2024-07-01
+68,Koteshwor,46-60,2,Medium,Weekly,902,True,False,False,Cash,True,24,2023-12-04
+69,Lazimpat,36-45,2,Medium,2-3x/week,1222,False,False,True,Digital Wallet,True,38,2022-10-10
+70,Baluwatar,26-35,1,Medium,Daily,638,True,False,True,Cash,True,17,2024-07-01
+71,Baneshwor,36-45,4,Medium,2-3x/week,827,True,False,False,Cash,True,19,2024-05-02
+72,Koteshwor,26-35,2,Medium,2-3x/week,914,False,False,True,Cash,False,6,2025-05-27
+73,Jhamsikhel,26-35,1,Low,Daily,394,True,True,False,Cash,True,31,2023-05-08
+74,Kalimati,36-45,6,High,Weekly,1274,False,False,False,Cash,True,56,2021-04-18
+75,Jhamsikhel,36-45,6,Medium,2-3x/week,1034,False,False,False,Card,True,20,2024-04-02
+76,Thamel,36-45,4,High,Weekly,2773,False,False,True,Cash,True,43,2022-05-13
+77,Baluwatar,18-25,2,Low,Daily,471,True,False,False,Cash,True,37,2022-11-09
+78,Balaju,46-60,4,Medium,2-3x/week,1205,True,False,False,Cash,True,53,2021-07-17
+79,Kalimati,60+,1,Low,Weekly,619,True,False,False,Cash,True,41,2022-07-12
+80,Kupondole,26-35,1,Low,Weekly,678,True,False,False,Card,True,42,2022-06-12
+81,Balaju,36-45,4,High,Bi-weekly,2860,False,False,False,Cash,True,25,2023-11-04
+82,Thamel,46-60,4,Medium,Weekly,638,True,False,False,Cash,True,52,2021-08-16
+83,Thamel,36-45,5,High,2-3x/week,2320,False,False,False,Cash,False,4,2025-07-26
+84,Jhamsikhel,36-45,4,High,2-3x/week,2382,False,False,True,Card,True,15,2024-08-30
+85,Kalimati,26-35,1,Medium,2-3x/week,694,True,False,False,Digital Wallet,True,20,2024-04-02
+86,Sankhamul,60+,2,Low,2-3x/week,645,True,False,True,Cash,True,18,2024-06-01
+87,Balaju,26-35,3,Medium,Daily,923,False,True,False,Digital Wallet,True,31,2023-05-08
+88,Koteshwor,18-25,1,Low,Weekly,566,True,False,True,Mobile Banking,True,46,2022-02-12
+89,Baneshwor,26-35,4,High,Weekly,2135,False,False,True,Digital Wallet,True,10,2025-01-27
+90,Baneshwor,46-60,4,Low,2-3x/week,389,True,False,True,Cash,True,34,2023-02-07
+91,Sankhamul,36-45,3,Medium,Daily,1263,True,True,True,Cash,True,29,2023-07-07
+92,Sankhamul,36-45,2,Medium,Daily,683,True,False,False,Cash,True,40,2022-08-11
+93,Thamel,26-35,2,Medium,2-3x/week,1322,True,False,False,Card,True,16,2024-07-31
+94,Kalimati,36-45,3,High,Weekly,1701,False,False,True,Cash,False,4,2025-07-26
+95,Thamel,26-35,1,Medium,2-3x/week,1477,True,False,False,Mobile Banking,True,7,2025-04-27
+96,Kalimati,18-25,1,Low,2-3x/week,627,True,True,False,Cash,True,33,2023-03-09
+97,Chabahil,26-35,1,Low,2-3x/week,419,True,False,False,Mobile Banking,True,54,2021-06-17
+98,Kupondole,36-45,3,Low,2-3x/week,460,True,False,True,Cash,True,36,2022-12-09
+99,Chabahil,36-45,6,Medium,2-3x/week,985,True,True,False,Cash,True,30,2023-06-07
+100,Balaju,36-45,3,High,Weekly,2503,False,True,True,Mobile Banking,True,23,2024-01-03
+101,Thamel,36-45,4,High,Weekly,2504,False,False,True,Digital Wallet,False,4,2025-07-26
+102,Koteshwor,36-45,3,Medium,Daily,745,True,False,True,Cash,True,37,2022-11-09
+103,Balaju,36-45,5,Low,Daily,326,True,False,False,Cash,True,12,2024-11-28
+104,Balaju,36-45,4,High,Weekly,1901,False,False,True,Cash,True,43,2022-05-13
+105,Thamel,18-25,2,Low,Daily,595,True,False,False,Digital Wallet,True,40,2022-08-11
+106,Baluwatar,46-60,4,High,2-3x/week,2535,False,False,True,Cash,True,35,2023-01-08
+107,Baneshwor,18-25,2,Medium,2-3x/week,753,True,False,True,Card,True,43,2022-05-13
+108,Kalimati,36-45,3,High,Weekly,1371,False,False,True,Cash,True,37,2022-11-09
+109,Chabahil,46-60,6,High,Weekly,2720,False,True,True,Digital Wallet,True,8,2025-03-28
+110,Kupondole,46-60,5,Medium,Weekly,1065,True,False,False,Mobile Banking,True,47,2022-01-13
+111,Koteshwor,36-45,6,Medium,2-3x/week,990,True,False,True,Mobile Banking,True,50,2021-10-15
+112,Sankhamul,46-60,4,High,Bi-weekly,1601,False,False,False,Card,True,24,2023-12-04
+113,Baluwatar,36-45,4,High,Weekly,2185,False,False,True,Cash,True,49,2021-11-14
+114,Baneshwor,46-60,3,Medium,Weekly,1025,False,False,True,Mobile Banking,True,59,2021-01-18
+115,Pulchowk,26-35,2,High,2-3x/week,2013,False,False,False,Card,True,53,2021-07-17
+116,Chabahil,36-45,5,High,Weekly,2120,False,False,True,Card,True,49,2021-11-14
+117,Baluwatar,36-45,3,High,Weekly,1492,False,True,True,Mobile Banking,True,9,2025-02-26
+118,Thamel,26-35,1,High,Weekly,2138,False,False,False,Mobile Banking,True,24,2023-12-04
+119,Sankhamul,46-60,6,High,2-3x/week,2807,False,False,False,Card,True,45,2022-03-14
+120,Koteshwor,18-25,2,Low,Weekly,675,True,False,True,Mobile Banking,True,49,2021-11-14
+121,Balaju,46-60,6,Low,Daily,477,True,False,False,Digital Wallet,True,35,2023-01-08
+122,Jhamsikhel,36-45,5,Low,Weekly,656,True,True,False,Cash,True,28,2023-08-06
+123,Balaju,18-25,3,Low,Daily,324,True,False,True,Card,True,15,2024-08-30
+124,Jhamsikhel,26-35,3,Medium,Daily,915,True,False,False,Cash,True,45,2022-03-14
+125,Baluwatar,46-60,3,Medium,2-3x/week,1348,False,False,False,Cash,True,59,2021-01-18
+126,Sankhamul,26-35,2,Low,Weekly,655,True,False,False,Cash,True,43,2022-05-13
+127,Koteshwor,36-45,5,Low,Weekly,736,True,False,True,Digital Wallet,True,14,2024-09-29
+128,Chabahil,18-25,1,Medium,Weekly,616,True,False,True,Mobile Banking,True,48,2021-12-14
+129,Jhamsikhel,26-35,1,Medium,Weekly,1011,False,False,True,Mobile Banking,True,32,2023-04-08
+130,Baneshwor,18-25,2,Medium,Daily,1485,True,False,True,Mobile Banking,True,47,2022-01-13
+131,Chabahil,36-45,3,High,2-3x/week,2106,False,False,True,Digital Wallet,True,11,2024-12-28
+132,Koteshwor,18-25,1,Medium,Weekly,698,True,True,False,Digital Wallet,True,52,2021-08-16
+133,Lazimpat,46-60,3,Low,Weekly,681,True,True,True,Mobile Banking,True,16,2024-07-31
+134,Kupondole,36-45,4,Medium,Weekly,856,True,False,False,Cash,True,49,2021-11-14
+135,Balaju,36-45,4,Medium,2-3x/week,659,True,False,False,Card,True,46,2022-02-12
+136,Lazimpat,46-60,4,Low,Daily,615,True,False,True,Cash,True,30,2023-06-07
+137,Pulchowk,26-35,2,Medium,Daily,1430,False,False,True,Card,True,13,2024-10-29
+138,Thamel,18-25,1,Medium,2-3x/week,1206,False,False,False,Mobile Banking,True,41,2022-07-12
+139,Kalimati,36-45,5,Low,Daily,345,True,True,True,Card,True,20,2024-04-02
+140,Thamel,36-45,2,Medium,2-3x/week,1400,False,True,False,Cash,True,39,2022-09-10
+141,Lazimpat,60+,1,Medium,Weekly,705,True,True,False,Card,False,6,2025-05-27
+142,Balaju,46-60,2,Medium,2-3x/week,863,False,False,False,Card,True,7,2025-04-27
+143,Sankhamul,46-60,4,High,Weekly,1714,False,True,True,Cash,True,18,2024-06-01
+144,Jhamsikhel,36-45,4,Medium,2-3x/week,746,False,False,True,Card,True,55,2021-05-18
+145,Baluwatar,26-35,1,Medium,2-3x/week,911,False,False,True,Digital Wallet,True,29,2023-07-07
+146,Jhamsikhel,18-25,1,Medium,Weekly,758,True,False,False,Digital Wallet,True,20,2024-04-02
+147,Chabahil,18-25,3,Medium,2-3x/week,716,True,False,True,Digital Wallet,True,39,2022-09-10
+148,Koteshwor,60+,1,Low,Daily,317,True,False,False,Cash,True,8,2025-03-28
+149,Baneshwor,46-60,3,Medium,Weekly,974,True,True,True,Cash,True,47,2022-01-13
+150,Kalimati,36-45,4,Low,2-3x/week,644,True,False,True,Card,False,1,2025-10-24
+151,Kalimati,36-45,4,Medium,Daily,609,True,True,True,Cash,True,30,2023-06-07
+152,Balaju,36-45,3,Medium,2-3x/week,1175,True,False,False,Cash,True,12,2024-11-28
+153,Kupondole,46-60,5,Medium,Weekly,1219,True,True,False,Cash,True,37,2022-11-09
+154,Baneshwor,18-25,2,Low,Daily,358,True,False,True,Cash,True,42,2022-06-12
+155,Baneshwor,60+,3,Low,Weekly,605,True,False,True,Cash,True,43,2022-05-13
+156,Lazimpat,26-35,2,Low,Daily,607,True,False,True,Digital Wallet,True,50,2021-10-15
+157,Kupondole,18-25,2,Medium,Weekly,685,True,False,False,Card,True,30,2023-06-07
+158,Lazimpat,26-35,3,High,Weekly,2186,False,False,False,Digital Wallet,True,19,2024-05-02
+159,Kupondole,36-45,4,Medium,Daily,1303,True,False,True,Digital Wallet,True,9,2025-02-26
+160,Kupondole,36-45,5,High,Weekly,1693,False,False,True,Mobile Banking,True,13,2024-10-29
+161,Balaju,26-35,3,Medium,2-3x/week,1054,True,False,True,Card,True,21,2024-03-03
+162,Baluwatar,26-35,2,Low,Daily,727,True,True,True,Cash,True,14,2024-09-29
+163,Koteshwor,46-60,4,Medium,Weekly,1049,True,True,True,Cash,True,34,2023-02-07
+164,Kupondole,26-35,2,Medium,2-3x/week,1413,False,False,True,Cash,True,55,2021-05-18
+165,Kupondole,46-60,3,High,2-3x/week,1988,False,False,True,Cash,False,4,2025-07-26
+166,Kupondole,26-35,2,High,Weekly,2367,False,True,False,Card,True,13,2024-10-29
+167,Baneshwor,46-60,4,Low,Weekly,338,True,False,False,Cash,True,42,2022-06-12
+168,Koteshwor,46-60,4,Low,Weekly,471,True,True,False,Mobile Banking,True,55,2021-05-18
+169,Jhamsikhel,46-60,5,Medium,Daily,609,True,False,False,Card,True,49,2021-11-14
+170,Koteshwor,26-35,2,Medium,Weekly,766,False,True,False,Card,True,50,2021-10-15
+171,Kupondole,26-35,3,High,2-3x/week,1861,False,True,False,Digital Wallet,True,32,2023-04-08
+172,Sankhamul,26-35,2,Medium,2-3x/week,1369,True,False,False,Card,True,39,2022-09-10
+173,Balaju,36-45,6,Low,Daily,517,True,False,False,Card,True,36,2022-12-09
+174,Kalimati,36-45,4,Medium,2-3x/week,669,True,True,True,Cash,False,5,2025-06-26
+175,Chabahil,26-35,2,High,Weekly,2213,False,False,True,Cash,False,2,2025-09-24
+176,Pulchowk,26-35,2,High,Weekly,1315,False,True,True,Mobile Banking,True,13,2024-10-29
+177,Balaju,26-35,2,Medium,Weekly,611,True,False,False,Mobile Banking,True,45,2022-03-14
+178,Pulchowk,26-35,1,High,Bi-weekly,1563,False,False,False,Cash,True,22,2024-02-02
+179,Lazimpat,46-60,5,Medium,2-3x/week,1099,False,True,True,Cash,False,2,2025-09-24
+180,Balaju,18-25,4,Medium,2-3x/week,779,True,False,False,Cash,True,22,2024-02-02
+181,Sankhamul,36-45,4,Medium,2-3x/week,1160,True,False,True,Digital Wallet,True,30,2023-06-07
+182,Jhamsikhel,26-35,1,High,2-3x/week,2898,False,True,False,Card,True,20,2024-04-02
+183,Lazimpat,36-45,5,Low,Weekly,463,True,False,True,Digital Wallet,True,46,2022-02-12
+184,Baneshwor,36-45,4,Low,Daily,691,True,False,True,Cash,True,45,2022-03-14
+185,Chabahil,46-60,3,Medium,Weekly,1131,True,True,False,Cash,False,2,2025-09-24
+186,Chabahil,26-35,2,Medium,Daily,944,True,False,True,Digital Wallet,True,9,2025-02-26
+187,Pulchowk,26-35,1,Low,Daily,670,True,True,False,Digital Wallet,False,4,2025-07-26
+188,Pulchowk,26-35,1,Low,Daily,719,True,False,True,Cash,True,52,2021-08-16
+189,Baluwatar,26-35,2,High,Weekly,1797,False,False,True,Cash,True,21,2024-03-03
+190,Jhamsikhel,46-60,4,Medium,Daily,664,True,False,False,Cash,True,37,2022-11-09
+191,Baneshwor,26-35,1,Medium,2-3x/week,1367,True,False,True,Card,True,18,2024-06-01
+192,Kalimati,46-60,4,High,Weekly,1753,False,False,False,Card,True,9,2025-02-26
+193,Balaju,36-45,4,Medium,Weekly,1425,True,False,False,Cash,True,8,2025-03-28
+194,Sankhamul,36-45,3,High,Weekly,2396,False,True,False,Cash,True,37,2022-11-09
+195,Kalimati,18-25,1,Medium,Daily,1007,True,True,True,Card,True,31,2023-05-08
+196,Baneshwor,26-35,3,Medium,Daily,1090,True,False,False,Cash,True,10,2025-01-27
+197,Jhamsikhel,18-25,2,High,Weekly,1559,False,False,True,Cash,True,49,2021-11-14
+198,Baneshwor,36-45,5,Medium,2-3x/week,789,False,False,True,Cash,False,2,2025-09-24
+199,Jhamsikhel,36-45,6,Medium,2-3x/week,825,True,False,False,Cash,True,25,2023-11-04
+200,Kalimati,36-45,4,Medium,Weekly,1013,False,False,True,Cash,True,21,2024-03-03
+201,Baluwatar,36-45,3,High,2-3x/week,2142,False,False,False,Cash,True,8,2025-03-28
+202,Kalimati,36-45,3,Low,Daily,449,True,False,False,Cash,True,18,2024-06-01
+203,Lazimpat,26-35,3,High,2-3x/week,2630,False,False,False,Card,True,33,2023-03-09
+204,Kalimati,36-45,3,Low,Daily,407,True,False,False,Cash,True,42,2022-06-12
+205,Koteshwor,18-25,1,Medium,Weekly,703,True,False,False,Card,True,21,2024-03-03
+206,Pulchowk,36-45,4,Medium,2-3x/week,1197,False,False,False,Cash,True,57,2021-03-19
+207,Lazimpat,46-60,4,High,Bi-weekly,2293,False,False,False,Cash,False,4,2025-07-26
+208,Baneshwor,46-60,3,Low,2-3x/week,609,True,False,True,Card,False,4,2025-07-26
+209,Chabahil,46-60,2,Medium,2-3x/week,1125,False,True,True,Card,True,56,2021-04-18
+210,Kalimati,36-45,5,Medium,Weekly,1416,False,True,False,Card,True,58,2021-02-17
+211,Jhamsikhel,26-35,3,Medium,2-3x/week,949,True,False,True,Cash,True,59,2021-01-18
+212,Chabahil,36-45,6,High,Weekly,1600,False,False,True,Cash,True,15,2024-08-30
+213,Jhamsikhel,60+,2,Medium,Weekly,1436,True,False,True,Cash,True,49,2021-11-14
+214,Jhamsikhel,26-35,2,Low,Weekly,725,True,False,True,Card,True,37,2022-11-09
+215,Baneshwor,46-60,4,Medium,Daily,859,True,False,False,Card,True,36,2022-12-09
+216,Jhamsikhel,18-25,1,Low,Daily,383,True,False,False,Cash,True,44,2022-04-13
+217,Koteshwor,26-35,1,Low,Weekly,419,True,False,True,Card,True,25,2023-11-04
+218,Jhamsikhel,18-25,2,Low,Daily,549,True,False,True,Card,True,27,2023-09-05
+219,Pulchowk,18-25,1,Medium,2-3x/week,1071,True,False,True,Card,True,14,2024-09-29
+220,Balaju,36-45,6,Low,2-3x/week,720,True,False,True,Mobile Banking,True,12,2024-11-28
+221,Balaju,26-35,1,Medium,2-3x/week,926,False,False,False,Cash,True,28,2023-08-06
+222,Koteshwor,36-45,5,Medium,2-3x/week,1093,True,False,True,Mobile Banking,True,48,2021-12-14
+223,Balaju,36-45,4,Medium,2-3x/week,685,True,False,True,Cash,True,35,2023-01-08
+224,Baluwatar,46-60,3,Medium,Daily,982,False,False,True,Cash,True,15,2024-08-30
+225,Jhamsikhel,26-35,1,High,Weekly,2249,False,False,True,Cash,False,3,2025-08-25
+226,Kalimati,26-35,2,Medium,2-3x/week,1390,False,False,False,Mobile Banking,True,56,2021-04-18
+227,Chabahil,36-45,3,High,Weekly,2820,False,False,False,Cash,True,46,2022-02-12
+228,Kalimati,36-45,4,Medium,Daily,1447,False,False,True,Mobile Banking,True,33,2023-03-09
+229,Chabahil,26-35,1,High,Weekly,2842,False,False,False,Mobile Banking,True,19,2024-05-02
+230,Balaju,46-60,4,High,Weekly,2212,False,False,False,Cash,True,38,2022-10-10
+231,Koteshwor,36-45,3,Low,2-3x/week,652,True,True,False,Cash,False,5,2025-06-26
+232,Baluwatar,26-35,3,High,Weekly,1410,False,False,False,Mobile Banking,True,44,2022-04-13
+233,Chabahil,26-35,1,High,Bi-weekly,2185,False,False,True,Cash,True,33,2023-03-09
+234,Kupondole,36-45,6,High,2-3x/week,2298,False,False,False,Cash,False,5,2025-06-26
+235,Chabahil,36-45,6,Medium,Daily,871,True,False,True,Card,False,6,2025-05-27
+236,Balaju,36-45,6,Low,Daily,366,True,False,True,Cash,True,21,2024-03-03
+237,Baluwatar,46-60,4,High,Bi-weekly,2624,False,False,False,Card,True,18,2024-06-01
+238,Baluwatar,46-60,4,Medium,Daily,1487,True,False,True,Cash,True,19,2024-05-02
+239,Sankhamul,36-45,2,High,Bi-weekly,2950,False,True,False,Mobile Banking,False,3,2025-08-25
+240,Koteshwor,36-45,5,High,Weekly,2296,False,False,False,Cash,True,47,2022-01-13
+241,Baneshwor,26-35,3,Medium,Daily,885,True,False,True,Mobile Banking,True,53,2021-07-17
+242,Baluwatar,26-35,3,Medium,Daily,1375,False,False,True,Mobile Banking,True,55,2021-05-18
+243,Thamel,26-35,2,Low,2-3x/week,768,True,False,True,Mobile Banking,False,3,2025-08-25
+244,Chabahil,26-35,1,High,Weekly,2176,False,True,False,Cash,True,23,2024-01-03
+245,Kalimati,26-35,2,Medium,2-3x/week,625,True,True,False,Card,True,57,2021-03-19
+246,Baluwatar,26-35,2,Low,Daily,728,True,False,True,Cash,True,27,2023-09-05
+247,Pulchowk,60+,1,Medium,Weekly,1321,True,False,True,Cash,True,42,2022-06-12
+248,Thamel,36-45,4,Medium,2-3x/week,1031,True,False,True,Cash,True,46,2022-02-12
+249,Thamel,26-35,1,Low,Daily,640,True,False,True,Card,True,54,2021-06-17
+250,Balaju,26-35,1,Medium,Daily,1418,False,False,True,Digital Wallet,True,46,2022-02-12
+251,Baluwatar,36-45,6,Low,Daily,318,True,False,False,Card,True,12,2024-11-28
+252,Thamel,46-60,6,High,2-3x/week,2058,False,True,False,Digital Wallet,True,49,2021-11-14
+253,Baneshwor,36-45,3,Medium,2-3x/week,1193,True,False,True,Mobile Banking,True,12,2024-11-28
+254,Koteshwor,26-35,3,Medium,2-3x/week,801,True,False,True,Digital Wallet,True,54,2021-06-17
+255,Balaju,36-45,5,High,2-3x/week,2737,False,False,False,Mobile Banking,False,2,2025-09-24
+256,Thamel,36-45,4,Medium,Daily,956,True,False,True,Card,True,57,2021-03-19
+257,Jhamsikhel,46-60,4,Medium,2-3x/week,974,True,False,True,Cash,True,32,2023-04-08
+258,Baluwatar,36-45,4,High,2-3x/week,2298,False,False,True,Card,True,36,2022-12-09
+259,Chabahil,36-45,4,Low,2-3x/week,495,True,True,False,Mobile Banking,True,19,2024-05-02
+260,Koteshwor,36-45,4,Medium,Daily,725,True,True,False,Cash,True,48,2021-12-14
+261,Baneshwor,36-45,4,Low,Daily,733,True,False,True,Cash,True,11,2024-12-28
+262,Baneshwor,18-25,1,High,Weekly,2786,False,True,False,Card,True,30,2023-06-07
+263,Koteshwor,46-60,3,High,2-3x/week,2310,False,False,False,Cash,True,29,2023-07-07
+264,Sankhamul,60+,2,Low,Daily,367,True,False,True,Cash,True,45,2022-03-14
+265,Jhamsikhel,26-35,3,Medium,Weekly,708,True,True,True,Cash,True,44,2022-04-13
+266,Sankhamul,36-45,3,Medium,Daily,1082,True,False,True,Card,True,35,2023-01-08
+267,Chabahil,26-35,2,Medium,2-3x/week,1452,True,False,False,Mobile Banking,True,27,2023-09-05
+268,Kupondole,36-45,4,Medium,Daily,1357,False,True,False,Cash,True,46,2022-02-12
+269,Koteshwor,46-60,3,Medium,Weekly,1347,False,False,True,Cash,True,11,2024-12-28
+270,Thamel,36-45,4,Medium,Weekly,1098,True,False,False,Cash,True,51,2021-09-15
+271,Baneshwor,46-60,4,High,2-3x/week,2140,False,False,False,Digital Wallet,True,19,2024-05-02
+272,Jhamsikhel,26-35,1,High,2-3x/week,1919,False,False,False,Cash,False,3,2025-08-25
+273,Jhamsikhel,36-45,4,Medium,Weekly,1280,True,False,False,Cash,True,19,2024-05-02
+274,Lazimpat,36-45,5,Medium,Daily,664,True,False,True,Cash,True,8,2025-03-28
+275,Kupondole,46-60,5,High,Weekly,1902,False,True,True,Cash,False,4,2025-07-26
+276,Jhamsikhel,26-35,2,Medium,2-3x/week,889,True,True,False,Digital Wallet,True,17,2024-07-01
+277,Pulchowk,46-60,3,Medium,Daily,1073,True,False,True,Cash,True,8,2025-03-28
+278,Pulchowk,46-60,4,High,2-3x/week,2788,False,False,True,Cash,True,13,2024-10-29
+279,Kupondole,26-35,2,Medium,Daily,782,True,False,True,Digital Wallet,True,52,2021-08-16
+280,Baneshwor,36-45,3,High,Bi-weekly,1607,False,False,True,Cash,True,59,2021-01-18
+281,Pulchowk,36-45,4,Low,Weekly,547,True,False,True,Card,True,15,2024-08-30
+282,Balaju,18-25,2,Low,Daily,593,True,False,True,Card,False,6,2025-05-27
+283,Kupondole,46-60,2,High,Bi-weekly,2842,False,False,False,Cash,True,36,2022-12-09
+284,Lazimpat,46-60,4,High,Weekly,1890,False,True,False,Cash,True,33,2023-03-09
+285,Chabahil,36-45,5,Low,Daily,704,True,False,True,Cash,True,11,2024-12-28
+286,Thamel,36-45,6,Medium,2-3x/week,1322,False,True,True,Mobile Banking,True,28,2023-08-06
+287,Balaju,36-45,3,Medium,Weekly,1472,True,False,True,Digital Wallet,True,31,2023-05-08
+288,Lazimpat,26-35,2,Medium,Weekly,699,False,False,True,Cash,True,7,2025-04-27
+289,Baneshwor,36-45,3,Medium,2-3x/week,1087,True,False,True,Cash,True,13,2024-10-29
+290,Balaju,46-60,5,Medium,Daily,1185,True,False,True,Cash,True,36,2022-12-09
+291,Koteshwor,18-25,3,Medium,Weekly,1483,True,False,False,Card,True,38,2022-10-10
+292,Thamel,26-35,3,Medium,2-3x/week,1297,False,False,True,Card,True,41,2022-07-12
+293,Lazimpat,26-35,2,Medium,2-3x/week,654,True,False,True,Cash,True,43,2022-05-13
+294,Kupondole,36-45,6,High,2-3x/week,1530,False,False,False,Cash,True,45,2022-03-14
+295,Jhamsikhel,26-35,3,Medium,Weekly,825,True,False,True,Cash,True,26,2023-10-05
+296,Kalimati,46-60,5,High,Weekly,2366,False,False,False,Cash,True,26,2023-10-05
+297,Chabahil,36-45,5,High,2-3x/week,2562,False,True,False,Card,True,47,2022-01-13
+298,Chabahil,36-45,5,High,2-3x/week,2661,False,False,False,Card,True,50,2021-10-15
+299,Koteshwor,26-35,1,Medium,2-3x/week,1165,True,False,False,Card,True,58,2021-02-17
+300,Kupondole,60+,2,High,Weekly,2813,False,False,True,Cash,True,30,2023-06-07
+301,Jhamsikhel,36-45,3,Low,Weekly,539,True,False,True,Cash,True,44,2022-04-13
+302,Jhamsikhel,26-35,2,Medium,2-3x/week,1298,False,False,True,Card,True,19,2024-05-02
+303,Pulchowk,18-25,2,High,2-3x/week,2082,False,False,True,Digital Wallet,True,43,2022-05-13
+304,Kupondole,60+,3,Low,Weekly,777,True,False,True,Card,True,39,2022-09-10
+305,Thamel,26-35,2,Medium,2-3x/week,736,False,False,True,Digital Wallet,True,43,2022-05-13
+306,Kupondole,26-35,2,High,Weekly,2826,False,False,True,Card,True,44,2022-04-13
+307,Koteshwor,46-60,3,High,Bi-weekly,1328,False,True,False,Cash,True,20,2024-04-02
+308,Baneshwor,46-60,6,High,Weekly,1917,False,False,False,Cash,True,53,2021-07-17
+309,Sankhamul,36-45,5,High,Bi-weekly,2627,False,True,True,Cash,True,41,2022-07-12
+310,Kupondole,18-25,1,High,2-3x/week,1932,False,False,False,Digital Wallet,True,21,2024-03-03
+311,Baluwatar,26-35,3,Low,2-3x/week,626,True,False,True,Digital Wallet,True,23,2024-01-03
+312,Koteshwor,46-60,4,Medium,2-3x/week,967,True,False,True,Cash,False,4,2025-07-26
+313,Koteshwor,46-60,4,Medium,Weekly,639,True,False,False,Cash,False,4,2025-07-26
+314,Baluwatar,36-45,4,Low,Daily,664,True,True,True,Card,True,57,2021-03-19
+315,Balaju,18-25,2,Medium,Daily,1214,True,False,True,Cash,True,47,2022-01-13
+316,Baneshwor,60+,1,Medium,2-3x/week,942,False,False,False,Cash,True,51,2021-09-15
+317,Balaju,26-35,4,High,Bi-weekly,1703,False,False,True,Cash,True,16,2024-07-31
+318,Sankhamul,36-45,5,Low,Daily,553,True,False,False,Cash,True,57,2021-03-19
+319,Thamel,36-45,3,High,Weekly,2325,False,False,False,Cash,True,17,2024-07-01
+320,Balaju,36-45,3,Low,Daily,497,True,False,False,Card,True,57,2021-03-19
+321,Thamel,18-25,1,Low,Daily,639,True,False,False,Digital Wallet,True,12,2024-11-28
+322,Pulchowk,36-45,3,Medium,2-3x/week,1463,False,False,True,Digital Wallet,True,40,2022-08-11
+323,Koteshwor,36-45,5,Low,2-3x/week,712,True,False,True,Mobile Banking,True,19,2024-05-02
+324,Kupondole,36-45,5,High,2-3x/week,2706,False,False,True,Digital Wallet,True,25,2023-11-04
+325,Baneshwor,36-45,4,Medium,Weekly,912,False,False,False,Cash,True,16,2024-07-31
+326,Pulchowk,46-60,2,Medium,Daily,712,True,False,True,Cash,False,6,2025-05-27
+327,Thamel,36-45,5,Medium,Daily,632,True,False,False,Cash,False,2,2025-09-24
+328,Pulchowk,46-60,4,Medium,2-3x/week,1125,False,False,False,Mobile Banking,True,24,2023-12-04
+329,Lazimpat,46-60,6,Low,2-3x/week,501,True,True,False,Cash,True,41,2022-07-12
+330,Kupondole,26-35,2,Low,2-3x/week,370,True,False,True,Card,True,16,2024-07-31
+331,Lazimpat,26-35,2,High,Weekly,2518,False,True,False,Cash,True,41,2022-07-12
+332,Jhamsikhel,36-45,4,Low,2-3x/week,608,True,True,False,Cash,True,10,2025-01-27
+333,Balaju,36-45,4,Medium,2-3x/week,1107,True,True,True,Cash,True,53,2021-07-17
+334,Sankhamul,36-45,5,Medium,2-3x/week,1209,True,True,False,Cash,True,7,2025-04-27
+335,Thamel,36-45,6,Medium,2-3x/week,645,True,False,False,Cash,True,50,2021-10-15
+336,Sankhamul,36-45,2,High,Bi-weekly,1566,False,False,True,Card,True,26,2023-10-05
+337,Baluwatar,36-45,4,Medium,Daily,811,True,False,False,Cash,True,52,2021-08-16
+338,Thamel,26-35,1,Low,Daily,360,True,False,True,Digital Wallet,True,16,2024-07-31
+339,Lazimpat,26-35,2,High,Weekly,2387,False,False,True,Cash,True,10,2025-01-27
+340,Jhamsikhel,36-45,5,Medium,Daily,1089,True,False,False,Cash,True,28,2023-08-06
+341,Thamel,46-60,4,High,Weekly,1644,False,False,False,Digital Wallet,True,40,2022-08-11
+342,Baneshwor,36-45,3,High,Weekly,1262,False,False,True,Cash,False,4,2025-07-26
+343,Jhamsikhel,36-45,2,Medium,Weekly,806,True,False,True,Cash,True,38,2022-10-10
+344,Jhamsikhel,26-35,2,Medium,Weekly,841,False,False,False,Cash,False,5,2025-06-26
+345,Thamel,26-35,1,Medium,2-3x/week,876,False,True,False,Mobile Banking,True,46,2022-02-12
+346,Pulchowk,60+,2,Low,2-3x/week,594,True,False,True,Mobile Banking,False,6,2025-05-27
+347,Baluwatar,46-60,3,Medium,Weekly,686,False,False,False,Cash,True,22,2024-02-02
+348,Balaju,26-35,2,Low,2-3x/week,794,True,False,True,Digital Wallet,True,21,2024-03-03
+349,Lazimpat,36-45,5,Medium,2-3x/week,1013,True,True,False,Cash,True,10,2025-01-27
+350,Chabahil,36-45,3,Medium,2-3x/week,1278,True,False,True,Cash,True,28,2023-08-06
+351,Kalimati,36-45,4,Medium,2-3x/week,618,False,False,False,Cash,True,34,2023-02-07
+352,Baluwatar,36-45,4,Low,Weekly,347,True,False,True,Cash,True,24,2023-12-04
+353,Koteshwor,36-45,3,High,Weekly,2537,False,False,True,Cash,True,17,2024-07-01
+354,Sankhamul,18-25,2,Medium,2-3x/week,1015,False,False,False,Digital Wallet,True,56,2021-04-18
+355,Thamel,36-45,5,Medium,Daily,1229,False,False,True,Digital Wallet,True,45,2022-03-14
+356,Baluwatar,18-25,2,Medium,Daily,983,True,True,False,Card,True,57,2021-03-19
+357,Kalimati,60+,1,Medium,Daily,1433,True,False,True,Mobile Banking,True,42,2022-06-12
+358,Baluwatar,26-35,2,Medium,Daily,1173,True,False,True,Card,True,32,2023-04-08
+359,Sankhamul,26-35,3,High,Weekly,1870,False,False,False,Card,True,25,2023-11-04
+360,Baneshwor,46-60,4,High,Weekly,2006,False,False,False,Cash,True,19,2024-05-02
+361,Chabahil,36-45,3,Low,Weekly,712,True,True,True,Card,True,21,2024-03-03
+362,Koteshwor,46-60,4,Medium,Daily,1281,True,False,True,Cash,True,57,2021-03-19
+363,Kalimati,36-45,5,High,Weekly,1594,False,True,True,Card,True,12,2024-11-28
+364,Baluwatar,46-60,4,High,2-3x/week,1704,False,False,False,Card,False,1,2025-10-24
+365,Chabahil,36-45,3,Medium,Weekly,1185,False,False,False,Card,False,6,2025-05-27
+366,Kalimati,18-25,2,Medium,2-3x/week,1368,True,False,True,Mobile Banking,True,15,2024-08-30
+367,Kupondole,36-45,5,High,Weekly,1565,False,False,True,Mobile Banking,True,40,2022-08-11
+368,Jhamsikhel,18-25,3,High,Weekly,2773,False,True,False,Card,True,31,2023-05-08
+369,Sankhamul,46-60,5,High,2-3x/week,2878,False,False,True,Mobile Banking,True,11,2024-12-28
+370,Sankhamul,46-60,4,Low,Daily,590,True,True,True,Mobile Banking,True,49,2021-11-14
+371,Baneshwor,18-25,3,Medium,2-3x/week,807,True,False,True,Cash,True,29,2023-07-07
+372,Baluwatar,36-45,5,Medium,Daily,810,False,False,True,Card,True,59,2021-01-18
+373,Kupondole,60+,3,Medium,Weekly,1067,False,False,False,Digital Wallet,True,27,2023-09-05
+374,Pulchowk,46-60,3,High,Weekly,2566,False,False,False,Card,True,10,2025-01-27
+375,Jhamsikhel,26-35,2,Medium,Daily,1005,True,False,False,Cash,True,20,2024-04-02
+376,Lazimpat,46-60,4,Medium,Weekly,717,False,False,False,Mobile Banking,True,13,2024-10-29
+377,Lazimpat,36-45,3,High,Weekly,2075,False,False,True,Cash,True,40,2022-08-11
+378,Koteshwor,18-25,2,High,Bi-weekly,2029,False,False,True,Mobile Banking,True,56,2021-04-18
+379,Sankhamul,36-45,3,High,Bi-weekly,1411,False,False,False,Card,True,57,2021-03-19
+380,Kalimati,46-60,5,Low,Daily,608,True,False,False,Digital Wallet,True,30,2023-06-07
+381,Baluwatar,36-45,5,Medium,Daily,1362,True,False,True,Cash,True,37,2022-11-09
+382,Baneshwor,60+,2,High,Weekly,1255,False,True,True,Card,True,29,2023-07-07
+383,Kalimati,26-35,1,Medium,2-3x/week,635,True,False,True,Card,True,24,2023-12-04
+384,Kalimati,18-25,2,Medium,2-3x/week,695,True,False,False,Card,True,24,2023-12-04
+385,Baluwatar,18-25,1,High,Weekly,1934,False,False,False,Cash,True,56,2021-04-18
+386,Lazimpat,36-45,5,Medium,2-3x/week,998,True,True,True,Cash,True,32,2023-04-08
+387,Balaju,46-60,2,Medium,2-3x/week,800,True,False,False,Cash,True,35,2023-01-08
+388,Lazimpat,26-35,2,Medium,2-3x/week,1087,True,False,True,Digital Wallet,True,57,2021-03-19
+389,Chabahil,36-45,4,Medium,2-3x/week,1392,False,False,True,Digital Wallet,True,53,2021-07-17
+390,Baluwatar,26-35,1,High,2-3x/week,2220,False,False,True,Card,False,6,2025-05-27
+391,Baluwatar,46-60,5,Medium,2-3x/week,948,False,True,False,Cash,True,21,2024-03-03
+392,Koteshwor,36-45,4,High,Weekly,2137,False,False,False,Card,True,54,2021-06-17
+393,Baneshwor,36-45,4,Low,2-3x/week,797,True,False,False,Card,True,59,2021-01-18
+394,Koteshwor,46-60,4,Low,2-3x/week,488,True,True,True,Cash,True,17,2024-07-01
+395,Pulchowk,46-60,4,High,Weekly,2394,False,True,True,Cash,True,40,2022-08-11
+396,Baluwatar,36-45,6,Medium,2-3x/week,1070,False,False,False,Mobile Banking,True,47,2022-01-13
+397,Thamel,46-60,5,Medium,2-3x/week,739,False,True,False,Cash,True,12,2024-11-28
+398,Thamel,36-45,3,Low,2-3x/week,650,True,False,True,Card,True,21,2024-03-03
+399,Kalimati,46-60,4,Low,Daily,491,True,False,True,Cash,True,51,2021-09-15
+400,Sankhamul,26-35,2,Low,Daily,658,True,False,False,Digital Wallet,True,38,2022-10-10
+401,Chabahil,46-60,6,High,Weekly,2441,False,False,True,Cash,True,58,2021-02-17
+402,Thamel,36-45,4,High,2-3x/week,2578,False,True,True,Digital Wallet,True,42,2022-06-12
+403,Lazimpat,60+,2,High,Bi-weekly,1569,False,False,True,Cash,True,16,2024-07-31
+404,Kalimati,36-45,3,High,Weekly,2001,False,True,True,Cash,True,9,2025-02-26
+405,Koteshwor,36-45,3,Low,Daily,494,True,False,True,Cash,True,12,2024-11-28
+406,Balaju,36-45,4,Medium,Weekly,1451,False,False,True,Cash,True,54,2021-06-17
+407,Balaju,36-45,6,Medium,Weekly,1227,True,False,True,Cash,True,15,2024-08-30
+408,Koteshwor,26-35,2,Medium,Daily,1488,True,False,True,Cash,True,23,2024-01-03
+409,Baneshwor,36-45,3,High,Weekly,1391,False,False,True,Cash,True,49,2021-11-14
+410,Kalimati,46-60,5,Low,2-3x/week,610,True,False,True,Cash,False,5,2025-06-26
+411,Balaju,46-60,5,Medium,2-3x/week,1378,True,True,True,Cash,True,54,2021-06-17
+412,Chabahil,60+,1,High,Weekly,2718,False,True,True,Cash,False,1,2025-10-24
+413,Pulchowk,26-35,4,Medium,Daily,1089,True,False,False,Card,True,45,2022-03-14
+414,Kalimati,26-35,1,Medium,Daily,765,True,False,False,Cash,True,47,2022-01-13
+415,Kalimati,46-60,5,Medium,2-3x/week,844,True,True,False,Cash,True,23,2024-01-03
+416,Balaju,36-45,6,Medium,Daily,1170,False,False,True,Card,True,13,2024-10-29
+417,Pulchowk,36-45,3,Medium,Weekly,1018,True,False,True,Cash,True,48,2021-12-14
+418,Chabahil,46-60,4,Medium,2-3x/week,664,True,False,True,Cash,True,37,2022-11-09
+419,Baneshwor,36-45,2,High,2-3x/week,2057,False,True,False,Cash,True,54,2021-06-17
+420,Kalimati,36-45,5,High,2-3x/week,2999,False,True,True,Cash,True,57,2021-03-19
+421,Baluwatar,18-25,2,Low,2-3x/week,722,True,False,False,Cash,False,5,2025-06-26
+422,Jhamsikhel,46-60,3,Low,2-3x/week,305,True,False,False,Cash,True,32,2023-04-08
+423,Balaju,26-35,2,Medium,Daily,1434,False,False,False,Card,True,17,2024-07-01
+424,Balaju,26-35,3,High,Weekly,2416,False,False,False,Cash,True,59,2021-01-18
+425,Koteshwor,18-25,2,Medium,2-3x/week,712,True,True,True,Mobile Banking,False,5,2025-06-26
+426,Baneshwor,36-45,4,Low,Daily,667,True,False,False,Card,True,46,2022-02-12
+427,Koteshwor,26-35,3,Low,Daily,347,True,True,True,Cash,True,21,2024-03-03
+428,Jhamsikhel,60+,1,Low,Weekly,631,True,True,False,Cash,True,16,2024-07-31
+429,Thamel,18-25,3,Medium,Weekly,963,True,False,False,Card,False,4,2025-07-26
+430,Pulchowk,18-25,1,Medium,2-3x/week,671,False,False,True,Cash,True,12,2024-11-28
+431,Sankhamul,46-60,3,Medium,Weekly,1436,True,True,True,Card,True,37,2022-11-09
+432,Pulchowk,26-35,3,Low,2-3x/week,592,True,False,True,Digital Wallet,True,52,2021-08-16
+433,Baluwatar,26-35,1,Low,Weekly,584,True,True,True,Card,True,22,2024-02-02
+434,Lazimpat,18-25,1,Medium,2-3x/week,1252,True,False,True,Card,True,47,2022-01-13
+435,Baneshwor,26-35,1,Medium,Weekly,934,False,False,False,Card,True,20,2024-04-02
+436,Pulchowk,36-45,4,Medium,2-3x/week,1401,True,False,True,Cash,True,42,2022-06-12
+437,Baluwatar,36-45,5,Medium,2-3x/week,1433,True,False,False,Card,True,32,2023-04-08
+438,Pulchowk,46-60,4,High,Weekly,1203,False,False,True,Cash,True,17,2024-07-01
+439,Thamel,36-45,3,Medium,Weekly,1310,True,False,True,Cash,True,40,2022-08-11
+440,Lazimpat,36-45,5,Medium,2-3x/week,1480,False,False,True,Cash,True,20,2024-04-02
+441,Jhamsikhel,26-35,1,Medium,Weekly,1336,False,False,True,Cash,True,16,2024-07-31
+442,Jhamsikhel,26-35,3,Low,Weekly,459,True,False,False,Card,True,12,2024-11-28
+443,Koteshwor,18-25,1,Low,Daily,359,True,False,False,Digital Wallet,True,54,2021-06-17
+444,Sankhamul,36-45,5,Medium,Weekly,1212,True,False,True,Cash,True,14,2024-09-29
+445,Kupondole,36-45,3,High,Weekly,2677,False,False,True,Cash,True,16,2024-07-31
+446,Baneshwor,36-45,3,High,Weekly,1493,False,False,True,Cash,True,59,2021-01-18
+447,Kupondole,36-45,4,Medium,Daily,1309,False,False,False,Cash,True,46,2022-02-12
+448,Chabahil,46-60,4,Medium,2-3x/week,1394,True,False,False,Cash,True,33,2023-03-09
+449,Kupondole,36-45,4,Medium,Daily,1399,False,False,True,Cash,False,6,2025-05-27
+450,Balaju,26-35,2,High,2-3x/week,1271,False,True,True,Cash,True,11,2024-12-28
+451,Pulchowk,60+,2,Medium,Weekly,1210,False,False,True,Cash,False,1,2025-10-24
+452,Thamel,36-45,5,Medium,2-3x/week,1272,False,True,True,Card,True,45,2022-03-14
+453,Baneshwor,46-60,5,Medium,2-3x/week,1284,False,False,False,Cash,True,47,2022-01-13
+454,Kupondole,46-60,3,Medium,2-3x/week,1457,True,False,True,Cash,True,20,2024-04-02
+455,Kalimati,18-25,1,Medium,2-3x/week,1378,False,False,True,Card,False,6,2025-05-27
+456,Baneshwor,26-35,2,High,Bi-weekly,2666,False,True,False,Cash,True,39,2022-09-10
+457,Baneshwor,26-35,3,Medium,2-3x/week,1228,True,False,False,Mobile Banking,True,54,2021-06-17
+458,Jhamsikhel,26-35,2,Medium,Weekly,965,True,False,True,Digital Wallet,True,50,2021-10-15
+459,Chabahil,36-45,3,High,Weekly,2064,False,False,True,Card,True,17,2024-07-01
+460,Baluwatar,36-45,4,Medium,Daily,816,True,False,False,Cash,True,52,2021-08-16
+461,Koteshwor,18-25,3,High,Weekly,2945,False,True,True,Cash,True,48,2021-12-14
+462,Lazimpat,36-45,3,Low,Daily,717,True,True,False,Card,False,4,2025-07-26
+463,Thamel,18-25,2,Low,Daily,707,True,False,True,Cash,True,27,2023-09-05
+464,Balaju,26-35,1,Low,Daily,486,True,False,False,Card,True,46,2022-02-12
+465,Koteshwor,36-45,4,Medium,2-3x/week,665,False,False,False,Cash,True,7,2025-04-27
+466,Thamel,26-35,4,Medium,2-3x/week,643,True,False,True,Digital Wallet,True,37,2022-11-09
+467,Balaju,46-60,3,High,Weekly,2646,False,False,True,Digital Wallet,True,33,2023-03-09
+468,Sankhamul,26-35,2,Medium,2-3x/week,873,True,False,True,Cash,True,33,2023-03-09
+469,Chabahil,18-25,3,High,Weekly,2080,False,False,True,Cash,False,6,2025-05-27
+470,Koteshwor,46-60,4,Medium,Weekly,1278,False,False,False,Cash,True,45,2022-03-14
+471,Jhamsikhel,18-25,2,Medium,2-3x/week,929,True,False,False,Cash,False,3,2025-08-25
+472,Baluwatar,36-45,3,Medium,2-3x/week,893,True,False,True,Digital Wallet,True,20,2024-04-02
+473,Baneshwor,18-25,1,Medium,2-3x/week,794,False,False,False,Cash,True,15,2024-08-30
+474,Pulchowk,18-25,1,Medium,2-3x/week,600,True,False,True,Card,True,50,2021-10-15
+475,Chabahil,60+,2,Medium,2-3x/week,1019,True,False,False,Mobile Banking,True,18,2024-06-01
+476,Sankhamul,36-45,2,Low,2-3x/week,478,True,False,False,Cash,True,32,2023-04-08
+477,Baneshwor,36-45,2,High,2-3x/week,2121,False,False,False,Cash,True,30,2023-06-07
+478,Kupondole,18-25,1,Medium,2-3x/week,1412,True,False,True,Cash,True,57,2021-03-19
+479,Pulchowk,46-60,6,Medium,Weekly,973,False,False,False,Card,True,22,2024-02-02
+480,Pulchowk,18-25,1,High,2-3x/week,1898,False,False,True,Cash,True,49,2021-11-14
+481,Kupondole,36-45,3,Medium,2-3x/week,1444,False,False,True,Card,True,35,2023-01-08
+482,Chabahil,60+,1,Medium,2-3x/week,1393,False,False,True,Cash,True,23,2024-01-03
+483,Sankhamul,36-45,4,High,2-3x/week,2686,False,True,True,Cash,True,45,2022-03-14
+484,Chabahil,26-35,3,Low,Daily,349,True,True,False,Card,True,53,2021-07-17
+485,Balaju,46-60,5,Medium,2-3x/week,942,True,False,True,Card,False,2,2025-09-24
+486,Balaju,26-35,2,High,2-3x/week,2101,False,True,True,Mobile Banking,True,55,2021-05-18
+487,Kupondole,36-45,2,Medium,2-3x/week,1492,True,False,False,Cash,True,49,2021-11-14
+488,Chabahil,26-35,2,Medium,2-3x/week,1322,False,False,True,Card,True,33,2023-03-09
+489,Lazimpat,26-35,3,Medium,2-3x/week,644,True,False,False,Cash,True,39,2022-09-10
+490,Koteshwor,46-60,5,Medium,Daily,980,False,True,False,Card,True,9,2025-02-26
+491,Koteshwor,46-60,2,Low,Weekly,546,True,False,False,Digital Wallet,True,29,2023-07-07
+492,Baneshwor,60+,2,Low,Weekly,795,True,False,True,Cash,True,11,2024-12-28
+493,Baluwatar,46-60,2,Medium,2-3x/week,1148,True,False,False,Cash,True,56,2021-04-18
+494,Chabahil,26-35,4,Medium,Weekly,805,True,False,True,Cash,True,20,2024-04-02
+495,Chabahil,18-25,1,High,Weekly,1931,False,False,True,Card,True,18,2024-06-01
+496,Sankhamul,36-45,5,Medium,2-3x/week,1066,True,False,False,Digital Wallet,True,15,2024-08-30
+497,Balaju,26-35,3,Low,2-3x/week,399,True,False,True,Cash,True,47,2022-01-13
+498,Jhamsikhel,26-35,1,Medium,Weekly,1153,True,False,False,Digital Wallet,True,36,2022-12-09
+499,Balaju,46-60,2,High,2-3x/week,2662,False,False,False,Cash,True,51,2021-09-15
+500,Lazimpat,18-25,1,Low,2-3x/week,475,True,False,False,Digital Wallet,True,8,2025-03-28

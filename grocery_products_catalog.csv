@@ -1,0 +1,66 @@
+product_id,category,subcategory,product_name,brand,mrp_npr,cost_price_npr,margin_percent,demand_level,perishable,shelf_life_days,unit_type,local_product
+1,Rice & Grains,Rice,Basmati Rice 5kg,Local/Generic,650,500,30,High,False,365,kg/packet,True
+2,Rice & Grains,Rice,Sona Masoori 5kg,Local/Generic,550,425,28,High,False,365,kg/packet,True
+3,Rice & Grains,Rice,Local Rice 5kg,Local/Generic,400,320,25,Medium,False,365,kg/packet,True
+4,Rice & Grains,Rice,Brown Rice 1kg,Local/Generic,180,145,35,Low,False,365,kg/packet,True
+5,Rice & Grains,Lentils,Musuro Dal 1kg,Local/Generic,150,120,30,High,False,365,kg/packet,True
+6,Rice & Grains,Lentils,Chana Dal 1kg,Local/Generic,140,115,25,High,False,365,kg/packet,True
+7,Rice & Grains,Lentils,Moong Dal 1kg,Local/Generic,160,130,30,Medium,False,365,kg/packet,True
+8,Rice & Grains,Lentils,Rahar Dal 1kg,Local/Generic,135,110,25,Medium,False,365,kg/packet,True
+9,Rice & Grains,Flour,Wheat Flour 5kg,Local/Generic,350,280,25,High,False,365,kg/packet,True
+10,Rice & Grains,Flour,Maida 1kg,Local/Generic,65,52,25,Medium,False,365,kg/packet,True
+11,Rice & Grains,Flour,Corn Flour 500g,Local/Generic,120,96,25,Low,False,365,kg/packet,True
+12,Vegetables,Fresh Vegetables,Potato 1kg,Local Farm,60,45,33,Very High,True,7,kg,True
+13,Vegetables,Fresh Vegetables,Tomato 1kg,Local Farm,80,60,33,High,True,5,kg,True
+14,Vegetables,Fresh Vegetables,Onion 1kg,Local Farm,70,55,27,Very High,True,14,kg,True
+15,Vegetables,Fresh Vegetables,Cauliflower 1kg,Local Farm,90,70,29,Medium,True,5,kg,True
+16,Vegetables,Fresh Vegetables,Cabbage 1kg,Local Farm,50,38,32,Medium,True,7,kg,True
+17,Vegetables,Fresh Vegetables,Carrot 1kg,Local Farm,70,55,27,Medium,True,7,kg,True
+18,Vegetables,Fresh Vegetables,Green Beans 500g,Local Farm,65,50,30,Medium,True,4,kg,True
+19,Vegetables,Fresh Vegetables,Spinach 500g,Local Farm,40,30,33,Medium,True,3,kg,True
+20,Vegetables,Fresh Vegetables,Cucumber 1kg,Local Farm,60,48,25,Medium,True,5,kg,True
+21,Vegetables,Fresh Vegetables,Pumpkin 1kg,Local Farm,45,35,29,Low,True,14,kg,True
+22,Fruits,Fresh Fruits,Apple 1kg,Local/Imported,250,200,25,High,True,14,kg,True
+23,Fruits,Fresh Fruits,Banana 1 dozen,Local/Imported,120,90,33,Very High,True,5,kg,True
+24,Fruits,Fresh Fruits,Orange 1kg,Local/Imported,180,145,24,Medium,True,7,kg,True
+25,Fruits,Fresh Fruits,Papaya 1kg,Local/Imported,80,60,33,Medium,True,5,kg,True
+26,Fruits,Fresh Fruits,Grapes 500g,Local/Imported,200,165,21,Low,True,7,kg,True
+27,Fruits,Fresh Fruits,Watermelon 1kg,Local/Imported,50,40,25,Medium,True,7,kg,True
+28,Fruits,Fresh Fruits,Pomegranate 1kg,Local/Imported,280,230,22,Low,True,10,kg,True
+29,Fruits,Fresh Fruits,Mango 1kg,Local/Imported,200,160,25,High,True,5,kg,True
+30,Dairy,Dairy Products,Milk 1L,DDC,95,78,22,Very High,True,5,liter/packet,True
+31,Dairy,Dairy Products,Milk 1L,Dairy Development Corporation,92,76,21,Very High,True,5,liter/packet,True
+32,Dairy,Dairy Products,Yogurt 500g,DDC,85,68,25,High,True,7,liter/packet,True
+33,Dairy,Dairy Products,Paneer 200g,Local Dairy,180,145,24,Medium,True,5,liter/packet,True
+34,Dairy,Dairy Products,Butter 500g,DDC,450,370,22,Medium,True,30,liter/packet,True
+35,Dairy,Dairy Products,Cheese Slice 200g,Amul,280,230,22,Low,True,60,liter/packet,False
+36,Dairy,Dairy Products,Curd 500g,Local,65,50,30,High,True,5,liter/packet,True
+37,Meat & Fish,Fresh Meat/Fish,Chicken 1kg,Local Farm,480,400,20,Very High,True,2,kg,True
+38,Meat & Fish,Fresh Meat/Fish,Mutton 1kg,Local Farm,950,820,16,High,True,2,kg,True
+39,Meat & Fish,Fresh Meat/Fish,Buff 1kg,Local Farm,550,470,17,High,True,2,kg,True
+40,Meat & Fish,Fresh Meat/Fish,Fish (Rohu) 1kg,Local,650,550,18,Medium,True,1,kg,True
+41,Meat & Fish,Fresh Meat/Fish,Eggs 1 dozen,Local Farm,180,150,20,Very High,True,14,kg,True
+42,Meat & Fish,Fresh Meat/Fish,Pork 1kg,Local Farm,520,450,16,Medium,True,2,kg,True
+43,Cooking Essentials,Oil/Spices/Condiments,Mustard Oil 1L,Local,280,230,22,Very High,False,180,liter/kg,True
+44,Cooking Essentials,Oil/Spices/Condiments,Sunflower Oil 1L,Fortune,260,215,21,High,False,180,liter/kg,False
+45,Cooking Essentials,Oil/Spices/Condiments,Ghee 500g,Local,650,540,20,Medium,False,180,liter/kg,True
+46,Cooking Essentials,Oil/Spices/Condiments,Salt 1kg,Surya,25,20,25,Very High,False,365,liter/kg,False
+47,Cooking Essentials,Oil/Spices/Condiments,Sugar 1kg,Local,90,75,20,Very High,False,365,liter/kg,True
+48,Cooking Essentials,Oil/Spices/Condiments,Tea Leaves 250g,Kanchanjangha,120,95,26,Very High,False,365,liter/kg,True
+49,Cooking Essentials,Oil/Spices/Condiments,Turmeric Powder 100g,Local,60,48,25,High,False,365,liter/kg,True
+50,Cooking Essentials,Oil/Spices/Condiments,Chili Powder 100g,Local,55,44,25,High,False,365,liter/kg,True
+51,Cooking Essentials,Oil/Spices/Condiments,Cumin Seeds 100g,Local,70,56,25,Medium,False,365,liter/kg,True
+52,Cooking Essentials,Oil/Spices/Condiments,Coriander Powder 100g,Local,50,40,25,Medium,False,365,liter/kg,True
+53,Snacks & Beverages,Packaged Snacks/Drinks,Wai Wai Noodles,Wai Wai,20,16,25,Very High,False,180,packet/bottle,True
+54,Snacks & Beverages,Packaged Snacks/Drinks,Rara Noodles,Rara,20,16,25,High,False,180,packet/bottle,True
+55,Snacks & Beverages,Packaged Snacks/Drinks,Kurkure 50g,Kurkure,30,24,25,High,False,180,packet/bottle,False
+56,Snacks & Beverages,Packaged Snacks/Drinks,Coke 500ml,Coca Cola,60,48,25,High,False,365,packet/bottle,False
+57,Snacks & Beverages,Packaged Snacks/Drinks,Sprite 500ml,Sprite,60,48,25,Medium,False,365,packet/bottle,False
+58,Snacks & Beverages,Packaged Snacks/Drinks,Mineral Water 1L,Aquafina,40,32,25,High,False,365,packet/bottle,False
+59,Snacks & Beverages,Packaged Snacks/Drinks,Biscuits (Parle-G),Parle,25,20,25,Very High,False,180,packet/bottle,False
+60,Snacks & Beverages,Packaged Snacks/Drinks,Namkeen 100g,Local,60,48,25,Medium,False,90,packet/bottle,True
+61,Personal Care,Hygiene Products,Toothpaste,Colgate,120,95,26,High,False,365,piece,False
+62,Personal Care,Hygiene Products,Soap,Lifebuoy,45,36,25,High,False,365,piece,False
+63,Personal Care,Hygiene Products,Shampoo 200ml,Clinic Plus,180,145,24,Medium,False,365,piece,False
+64,Personal Care,Hygiene Products,Detergent 1kg,Tide,220,180,22,High,False,365,piece,False
+65,Personal Care,Hygiene Products,Toilet Paper 4 rolls,Local,120,95,26,Medium,False,365,piece,True
